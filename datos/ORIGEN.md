@@ -11,6 +11,9 @@
 | `esperanza_vida.csv` | Esperanza de vida al nacer por país | SIMULADO |
 | `ecv_hogares.csv` | Hogares con las variables de la Encuesta de Condiciones de Vida | SIMULADO |
 | `barometro.sav` | Barómetro con la estructura de los del CIS | SIMULADO |
+| `titanic.csv` | Pasajeros del Titanic (891): características y supervivencia. Conjunto clásico de aprendizaje automático | Real. Material del curso 2025-26 (C. G. Figuerola); es el conjunto de entrenamiento de la competición «Titanic» de Kaggle |
+| `matriculados_grado.csv` | Estudiantes matriculados en grado en España por rama y tipo de universidad, cursos 2015-16 a 2022-23 (separador `;`) | Material del curso 2025-26 (C. G. Figuerola). Fuente original por confirmar |
+| `hipotecas_ccaa.csv` | Préstamos hipotecarios formalizados por mes y comunidad autónoma, mayo de 2011 a mayo de 2025: número y cuantía en euros (separador `;`) | Material del curso 2025-26 (C. G. Figuerola), que cita como fuente al Notariado. Fuente original por confirmar |
 
 **SIMULADO** significa que los valores son inventados (con una forma verosímil) para poder
 practicar sin conexión y sin redistribuir microdatos con licencia. No describen la realidad

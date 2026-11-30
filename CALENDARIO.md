@@ -8,12 +8,12 @@ Sesiones síncronas en línea por Google Meet, de 2 horas. El enlace de cada ses
 | 2 | Viernes 4 dic 2026 | 16:00–18:00 | Programación científica: de un cálculo a una función | |
 | 3 | Miércoles 9 dic 2026 | 15:45–17:45 | Datos tabulares I: leer un CSV difícil y una API | |
 | 4 | Viernes 11 dic 2026 | 16:00–18:00 | Datos tabulares II: unir tablas y ordenar el código en un módulo | Se publica el **entregable 1** (sesiones 2–4) |
-| 5 | Miércoles 16 dic 2026 | 15:45–17:45 | Visualización: funciones que dibujan y una app mínima | Debate 2: gráficos engañosos |
+| 5 | Miércoles 16 dic 2026 | 15:45–17:45 | Visualización: funciones que dibujan y gráficos interactivos con Plotly | Debate 2: gráficos engañosos |
 | 6 | Viernes 18 dic 2026 | 16:00–18:00 | Análisis exploratorio: un flujo de pasos | Se publica el **entregable 2** (sesiones 5–6). Debate 3: ponderación y representatividad |
 | — | 19 dic – 12 ene | | Periodo sin clase | Entrega del entregable 1: domingo 10 ene (propuesta) |
 | 7 | Miércoles 13 ene 2027 | 15:45–17:45 | **Tutoría grupal**: propuestas de proyecto | Propuesta de proyecto (una página), entregada antes de la sesión |
-| 8 | Viernes 15 ene 2027 | 16:00–18:00 | Aprendizaje automático: el código de un modelo, ordenado y reproducible | Entrega del entregable 2: domingo 17 ene (propuesta) |
-| 9 | Miércoles 20 ene 2027 | 15:45–17:45 | Organizar y compartir un proyecto: estructura, entorno y GitHub | Debate 4 |
+| 8 | Viernes 15 ene 2027 | 16:00–18:00 | Aprendizaje automático con scikit-learn: el código de un modelo, ordenado y reproducible | Entrega del entregable 2: domingo 17 ene (propuesta) |
+| 9 | Miércoles 20 ene 2027 | 15:45–17:45 | Compartir un proyecto: una aplicación con Streamlit, estructura, entorno y GitHub | Debate 4 |
 | 10 | Viernes 22 ene 2027 | 16:00–18:00 | Optimización: medir, vectorizar y guardar en caché | Se publica el **entregable 3** (sesiones 8–10) |
 | 11 | Miércoles 27 ene 2027 | 15:45–17:45 | **Defensa de proyectos**: 8–10 presentaciones en directo | Vídeo del proyecto (3–4 min), antes de la sesión. Entrega del entregable 3: domingo 31 ene (propuesta) |
 

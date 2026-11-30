@@ -3,6 +3,8 @@ resultados/
 datos/descargas/
 /vivienda.py
 /mi_vivienda.py
+/app_hipotecas/
+/mi_app/
 # Microdatos con licencia: no se suben
 *.sav
 !datos/barometro.sav
@@ -22,3 +24,11 @@ sesiones/*/*_guion.md
 # Diapositivas: se comparten por Studium/Drive, no en el repositorio
 *.pptx
 ~$*
+
+# Material que se queda solo en OneDrive (no se publica en GitHub)
+/apps/
+/binder/
+/debates/
+/entregables/
+/proyecto/
+/scripts/

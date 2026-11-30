@@ -5,7 +5,7 @@ description = "Materiales de «Programación avanzada en Python aplicada al aná
 requires-python = ">=3.10"
 dependencies = [
     "numpy", "scipy", "pandas>=2.2", "pyarrow", "pyreadstat", "requests",
-    "matplotlib", "seaborn", "plotly", "statsmodels", "streamlit",
+    "matplotlib", "seaborn", "plotly", "statsmodels", "streamlit", "scikit-learn", "joblib",
     "jupyterlab", "nbformat", "nbclient", "ipykernel",
 ]
 
