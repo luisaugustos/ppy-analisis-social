@@ -18,15 +18,3 @@ Sesiones síncronas en línea por Google Meet, de 2 horas. El enlace de cada ses
 | 11 | Miércoles 27 ene 2027 | 15:45–17:45 | **Defensa de proyectos**: 8–10 presentaciones en directo | Vídeo del proyecto (3–4 min), antes de la sesión. Entrega del entregable 3: domingo 31 ene (propuesta) |
 
 Las fechas de entrega son una propuesta y deben confirmarse con la coordinación y con los calendarios de evaluación de ambas universidades.
-
-## Estructura de cada sesión
-
-Toda la sesión es guiada por el profesor: no hay trabajo en grupos. El guion detallado de cada sesión está en `sesiones/sNN_…/sNN_guion.md`.
-
-| Tiempo | Bloque | Qué ocurre |
-| --- | --- | --- |
-| 0:00–0:10 | Arranque | Objetivo de la sesión, dudas de la anterior, entregas y debates |
-| 0:10–0:55 | Teoría con código en vivo | Diapositivas breves y notebook de teoría: el profesor ejecuta y explica cada celda |
-| 0:55–1:05 | Pausa | |
-| 1:05–1:50 | Práctica guiada paso a paso | El profesor resuelve cada ejercicio escribiendo y explicando; los estudiantes lo reproducen en su notebook y preguntan |
-| 1:50–2:00 | Cierre | Resumen de ideas, entregable y pregunta de debate |
