@@ -29,19 +29,4 @@ Las sesiones se publican a medida que avanza el curso. Las diapositivas, los enu
 
 Después ejecuta la primera celda de código, que descarga esta carpeta con los datos.
 
-**En local, con `uv`.**
 
-```bash
-git clone https://github.com/luisaugustos/ppy-analisis-social.git
-cd ppy-analisis-social
-uv sync
-uv run jupyter lab
-```
-
-## Evaluación
-
-| Sistema | Peso | Qué es |
-| --- | --- | --- |
-| SE1 · Problemas | 30 % | Tres entregables con informe breve |
-| SE4 · Debates virtuales | 20 % | Un debate en el foro tras cada bloque |
-| SE10 · Proyecto final | 50 % | Se propone en la sesión 7 y se defiende en la 11 |
