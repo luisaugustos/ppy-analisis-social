@@ -8,6 +8,7 @@ datos/descargas/
 # Microdatos con licencia: no se suben
 *.sav
 !datos/barometro.sav
+!datos/cis-oct2026/3582.sav
 .venv/
 __pycache__/
 .ipynb_checkpoints/
